@@ -15,4 +15,4 @@ A very basic Flutter app that simulates a generic online ecommerce platform
 </div>
 
 ## Live Demo
-[OnlineStoreDemo on GitHub Pages](https://shayaandanishansari.github.io/GmailAppDemoUI/)
+[OnlineStoreDemo on GitHub Pages](https://shayaandanishansari.github.io/OnlineStoreDemo/)
